@@ -1,81 +1,82 @@
-
-body{
-    background-color:  #d1e0f0;
-    width: 80%;
-    margin: auto;
-    
+body {
+  background-color: #d1e0f0;
+  width: 80%;
+  margin: auto;
 }
 
-#header{
-    background-color: cornflowerblue;
-    text-align: center;
+#header {
+  background-color: cornflowerblue;
+  text-align: center;
 }
-a{
-    border:2px solid;
-    border-radius: 12px;
-    margin: 10px;
-    color: white;
-    background-color: darkblue;
-    padding: 15px;
+a {
+  display: inline-block;
+  border: 2px solid;
+  border-radius: 12px;
+  margin: 10px;
+  color: white;
+  background-color: darkblue;
+  padding: 15px;
 }
-div{
-    border: 2px solid;
-    border-radius: 15px;
-    margin: 40px;
-    padding: 20px;
-    background-color: white;
+div {
+  border: 2px solid;
+  border-radius: 15px;
+  margin: 40px;
+  padding: 20px;
+  background-color: white;
 }
-#contact{
-    background-color: cornflowerblue;
+#contact {
+  background-color: cornflowerblue;
 }
-#about img{
-    border-radius: 50%;
-    width: 70px;
-    float: left;
-    margin: 20px;
-    align-items: center;
+#about img {
+  border-radius: 50%;
+  width: 70px;
+  float: left;
+  margin: 20px;
+  align-items: center;
 }
-.about-content{
-    text-align: left;
-    margin-right: 100px;
+.about-content {
+  text-align: left;
+  margin-right: 100px;
 }
-.about{
-    display: flex;
-    border: 0;
+.about {
+  display: flex;
+  border: 0;
 }
-span{
-    color: #34a8eb;
-    
-   
+span {
+  color: #34a8eb;
 }
-#footer{
-     background-color: midnightblue;
-     text-align: center;
+#footer {
+  background-color: midnightblue;
+  text-align: center;
 }
-.p{
-    color: aliceblue;
+.p {
+  color: aliceblue;
 }
-.skill-card{
-   display: inline-block;
-  
-   border: 5px;
-   border-radius: 8px;
-   background-color: #d1e0f0;
+.skill-card {
+  display: inline-block;
+  width: 200px;
+  height: 130px;
+  border: 5px;
+  border-radius: 8px;
+  background-color: #d1e0f0;
 }
-.skill{
-    border: 0px;
-     text-align: center;
+.skill {
+  border: 0px;
+  text-align: center;
 }
-.job{
-    width:80%;
-    margin:15px;
-    background-color:  #d1e0f0;
-    border-left: 20px solid #0394fc;
+.job {
+  width: 80%;
+  margin: 15px;
+  background-color: #d1e0f0;
+  border-left: 20px solid #0394fc;
 }
-.job img{
-    width: 40px;
+.job img {
+  width: 40px;
+  float: left;
+  margin-right: 10px;
 }
-.job-title{
-    display: inline-block;
-    border: 0px;
+.job-title {
+  display: inline-block;
+  border: 0px;
+  width: 400px;
 }
