@@ -1,0 +1,81 @@
+
+body{
+    background-color:  #d1e0f0;
+    width: 80%;
+    margin: auto;
+    
+}
+
+#header{
+    background-color: cornflowerblue;
+    text-align: center;
+}
+a{
+    border:2px solid;
+    border-radius: 12px;
+    margin: 10px;
+    color: white;
+    background-color: darkblue;
+    padding: 15px;
+}
+div{
+    border: 2px solid;
+    border-radius: 15px;
+    margin: 40px;
+    padding: 20px;
+    background-color: white;
+}
+#contact{
+    background-color: cornflowerblue;
+}
+#about img{
+    border-radius: 50%;
+    width: 70px;
+    float: left;
+    margin: 20px;
+    align-items: center;
+}
+.about-content{
+    text-align: left;
+    margin-right: 100px;
+}
+.about{
+    display: flex;
+    border: 0;
+}
+span{
+    color: #34a8eb;
+    
+   
+}
+#footer{
+     background-color: midnightblue;
+     text-align: center;
+}
+.p{
+    color: aliceblue;
+}
+.skill-card{
+   display: inline-block;
+  
+   border: 5px;
+   border-radius: 8px;
+   background-color: #d1e0f0;
+}
+.skill{
+    border: 0px;
+     text-align: center;
+}
+.job{
+    width:80%;
+    margin:15px;
+    background-color:  #d1e0f0;
+    border-left: 20px solid #0394fc;
+}
+.job img{
+    width: 40px;
+}
+.job-title{
+    display: inline-block;
+    border: 0px;
+}
